@@ -970,7 +970,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .device--break {
     position: relative;
     z-index: 2;
-    margin-left: calc((var(--split-pad) + 56px) * -1);
+    margin-left: calc((var(--split-pad) + 36px) * -1);
   }
 }
 
@@ -1623,7 +1623,7 @@ a.nav__chip:hover { background: rgba(255, 255, 255, 0.14); border-color: var(--g
 /* language picker menu stays solid */
 .langs__button { background: rgba(255, 255, 255, 0.08); border-color: var(--glass-line); font-weight: 600; }
 .langs__button:hover { border-color: var(--glass-line-2); background: rgba(255, 255, 255, 0.14); }
-.langs__menu { background: rgba(8, 28, 21, 0.98); border-color: var(--glass-line-2); }
+.langs__menu { background: rgb(8, 28, 21); border-color: var(--glass-line-2); }
 a.langs__item:hover { background: rgba(255, 255, 255, 0.1); }
 
 /* footer */
@@ -1637,6 +1637,11 @@ a.langs__item:hover { background: rgba(255, 255, 255, 0.1); }
 
 /* legal pages */
 .legal a { color: color-mix(in srgb, var(--c2) 30%, var(--green-read)); }
+.legal a.btn { text-decoration: none; }
+.legal a.btn--primary { color: var(--on-c1); }
+.legal a.btn--outline { color: var(--ink); }
+.legal a.btn--ghost { color: var(--ink-2); }
+.legal a.btn--ghost:hover { color: var(--ink); }
 .legal code { border-color: var(--glass-line); background: rgba(255, 255, 255, 0.06); font-family: var(--sans); }
 .legal__meta, .last-updated { font-size: 0.875rem; color: var(--ink-3); margin-bottom: 28px; }
 .callout { background: var(--sheet); border-color: var(--glass-line); border-left-color: var(--c1); border-radius: 20px; }
