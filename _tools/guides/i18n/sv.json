@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Uppdaterad",
+    "date": "13 december 2026",
+    "cta_h2": "Mät en gång, <em>ha nytta av det hela säsongen.</em>",
+    "cta_lede": "Agrondo ritar dina fält på en satellitkarta, ger dig arealen och för journal över varje fält på din iPhone. Inget konto. Gratis att ladda ned.",
+    "download": "Ladda ned i App Store",
+    "more_guides": "Fler guider",
+    "read_guide": "Läs guiden",
+    "crumb_guides": "Guider",
+    "crumb_aria": "Brödsmulor",
+    "langs_label": "Även på",
+    "langs_aria": "Språk",
+    "nav": "Guider"
+  },
+  "index": {
+    "title": "Agrondo guider: mäta area och tomt",
+    "desc": "Två guider: mäta area på karta med iPhone och mäta area i Google Maps och Google Earth, steg för steg, för fält, mark och tomter.",
+    "h1": "Guider för att mäta mark",
+    "lede": "Enkla svar steg för steg på de frågor om att mäta mark som flest söker på. Varje guide börjar med det du redan kan göra gratis och visar sedan hur Agrondo gör det på iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "mata-area-iphone",
+      "title": "Mäta area på karta med iPhone: fält och tomt",
+      "desc": "Mäta area på karta med iPhone: rita gränsen för ett fält eller mät tomten på en satellitkarta och läs av arean i hektar, m² eller acres.",
+      "h1": "Mäta area på karta med iPhone",
+      "card": "Rita gränsen på en satellitkarta och läs av arean i hektar, kvadratmeter eller acres."
+    },
+    "measure-area-google-maps": {
+      "slug": "mata-area-google-maps",
+      "title": "Mäta area i Google Maps och Google Earth",
+      "desc": "Kan man mäta area i Google Maps? Nej, bara avstånd. Så mäter du arean på ett fält eller en tomt gratis i Google Earth, och så gör du på iPhone.",
+      "h1": "Mäta area i Google Maps",
+      "card": "Varför Google Maps bara ger dig ett avstånd, och var det kostnadsfria verktyget för area faktiskt finns."
+    }
+  },
+  "home": {
+    "eyebrow": "Guider",
+    "h2": "Frågor om fälten, <em>besvarade.</em>",
+    "lede": "Hjälp steg för steg med att mäta mark och föra anteckningar om gården, med det kostnadsfria sättet först.",
+    "all": "Alla guider"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

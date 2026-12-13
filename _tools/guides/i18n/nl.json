@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Bijgewerkt",
+    "date": "13 december 2026",
+    "cta_h2": "Eén keer meten, <em>het hele seizoen gebruiken.</em>",
+    "cta_lede": "Agrondo tekent je velden op een satellietkaart, geeft je de oppervlakte en houdt het logboek van elk veld bij op je iPhone. Geen account. Gratis te downloaden.",
+    "download": "Download in de App Store",
+    "more_guides": "Meer gidsen",
+    "read_guide": "Lees de gids",
+    "crumb_guides": "Gidsen",
+    "crumb_aria": "Kruimelpad",
+    "langs_label": "Ook in",
+    "langs_aria": "Talen",
+    "nav": "Gidsen"
+  },
+  "index": {
+    "title": "Agrondo gidsen: perceel opmeten",
+    "desc": "Twee gidsen: een perceel opmeten met je iPhone op de satellietkaart, en oppervlakte meten in Google Maps en Google Earth, stap voor stap.",
+    "h1": "Gidsen voor het opmeten van grond",
+    "lede": "Eenvoudige antwoorden, stap voor stap, op de vragen over grond opmeten waar het meest op wordt gezocht. Elke gids begint met wat je al gratis kunt doen en laat daarna zien hoe Agrondo het doet op de iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "perceel-opmeten-iphone",
+      "title": "Perceel opmeten met je iPhone: oppervlakte in hectare",
+      "desc": "Een perceel opmeten met je iPhone: trek de grens over een satellietkaart en lees de oppervlakte af in hectare of m², ook bij een ongelijke vorm.",
+      "h1": "Een perceel opmeten met je iPhone",
+      "card": "Trek de grens over een satellietkaart en lees de oppervlakte af in hectare, vierkante meters of acres."
+    },
+    "measure-area-google-maps": {
+      "slug": "oppervlakte-meten-google-maps",
+      "title": "Oppervlakte meten in Google Maps en Google Earth",
+      "desc": "Oppervlakte meten in Google Maps? Dat lukt niet, de app meet alleen afstand. Zo meet je een perceel gratis op met Google Earth of met je iPhone.",
+      "h1": "Oppervlakte meten in Google Maps",
+      "card": "Waarom Google Maps alleen een afstand geeft, en waar het gratis gereedschap voor oppervlakte echt zit."
+    }
+  },
+  "home": {
+    "eyebrow": "Gidsen",
+    "h2": "Vragen over je land, <em>beantwoord.</em>",
+    "lede": "Hulp stap voor stap bij het opmeten van grond en het bijhouden van je bedrijfsadministratie, met de gratis manier eerst.",
+    "all": "Alle gidsen"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

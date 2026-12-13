@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Actualizado el",
+    "date": "13 de diciembre de 2026",
+    "cta_h2": "Mídelo una vez, <em>tenlo toda la campaña.</em>",
+    "cta_lede": "Agrondo dibuja tus campos en un mapa satelital, te da la superficie y lleva el cuaderno de cada campo en tu iPhone. Sin cuenta. Descarga gratis.",
+    "download": "Descargar en el App Store",
+    "more_guides": "Más guías",
+    "read_guide": "Leer la guía",
+    "crumb_guides": "Guías",
+    "crumb_aria": "Ruta de navegación",
+    "langs_label": "También en",
+    "langs_aria": "Idiomas",
+    "nav": "Guías"
+  },
+  "index": {
+    "title": "Guías de Agrondo: medir terrenos",
+    "desc": "Cómo medir un terreno con el iPhone y cómo medir una superficie gratis en Google Maps y Google Earth: dos guías sencillas, paso a paso.",
+    "h1": "Guías para medir terrenos",
+    "lede": "Respuestas claras, paso a paso, a las preguntas más buscadas sobre cómo medir un terreno. Cada guía empieza por lo que ya puedes hacer gratis y luego muestra cómo lo hace Agrondo en el iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "app-para-medir-terrenos",
+      "title": "App para medir terrenos en el iPhone",
+      "desc": "App para medir terrenos en el iPhone: traza el lindero en un mapa satelital y mide hectáreas o metros cuadrados, también en un terreno irregular.",
+      "h1": "App para medir terrenos: cómo medir un campo en el iPhone",
+      "card": "Traza el lindero en un mapa satelital y lee la superficie en hectáreas, metros cuadrados o acres."
+    },
+    "measure-area-google-maps": {
+      "slug": "medir-superficie-google-maps",
+      "title": "Medir superficie en Google Maps y Google Earth",
+      "desc": "Google Maps mide distancias, no superficies. Así puedes medir hectáreas gratis en Google Earth, y cómo hacerlo en el iPhone con un mapa satelital.",
+      "h1": "Cómo medir superficie en Google Maps",
+      "card": "Por qué Google Maps solo te da una distancia y dónde está de verdad la herramienta gratuita de superficie."
+    }
+  },
+  "home": {
+    "eyebrow": "Guías",
+    "h2": "Preguntas del campo, <em>respondidas.</em>",
+    "lede": "Ayuda paso a paso para medir terrenos, empezando por la opción gratuita.",
+    "all": "Todas las guías"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

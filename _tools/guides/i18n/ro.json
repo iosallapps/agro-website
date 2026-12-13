@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Actualizat",
+    "date": "13 decembrie 2026",
+    "cta_h2": "Măsori o dată, <em>îl ai tot sezonul.</em>",
+    "cta_lede": "Agrondo desenează terenurile tale pe o hartă din satelit, îți dă suprafața și ține jurnalul fiecărui teren pe iPhone. Fără cont. Descărcare gratuită.",
+    "download": "Descarcă din App Store",
+    "more_guides": "Mai multe ghiduri",
+    "read_guide": "Citește ghidul",
+    "crumb_guides": "Ghiduri",
+    "crumb_aria": "Navigare",
+    "langs_label": "Și în",
+    "langs_aria": "Limbi",
+    "nav": "Ghiduri"
+  },
+  "index": {
+    "title": "Ghiduri Agrondo: măsurarea terenului",
+    "desc": "Cum măsori un teren cu telefonul pe harta din satelit și cum afli suprafața gratuit în Google Earth, pas cu pas, în hectare sau metri pătrați.",
+    "h1": "Ghiduri de măsurare a terenului",
+    "lede": "Răspunsuri simple, pas cu pas, la întrebările despre măsurarea terenului. Fiecare ghid începe cu ce poți face deja gratuit, apoi arată cum face asta Agrondo pe iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "masurare-teren-telefon",
+      "title": "Aplicație de măsurare teren cu telefonul (iPhone)",
+      "desc": "Aplicație de măsurare teren cu telefonul: trasezi hotarul pe harta din satelit și afli suprafața terenului agricol în hectare sau metri pătrați.",
+      "h1": "Aplicație de măsurare teren cu telefonul",
+      "card": "Trasezi hotarul pe harta din satelit și citești suprafața în hectare, metri pătrați sau acri."
+    },
+    "measure-area-google-maps": {
+      "slug": "masurare-teren-google-maps",
+      "title": "Măsurare teren în Google Maps și Google Earth",
+      "desc": "Măsurare suprafață teren în Google Maps: aplicația dă doar distanțe. Vezi cum afli gratuit suprafața în Google Earth și cum o faci pe iPhone.",
+      "h1": "Măsurare teren în Google Maps: cum afli suprafața",
+      "card": "De ce Google Maps îți dă doar o distanță și unde găsești gratuit măsurarea suprafeței."
+    }
+  },
+  "home": {
+    "eyebrow": "Ghiduri",
+    "h2": "Întrebări despre teren, <em>cu răspuns.</em>",
+    "lede": "Ajutor pas cu pas pentru măsurarea terenului, cu varianta gratuită mai întâi.",
+    "all": "Toate ghidurile"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Aktualizacja",
+    "date": "13 grudnia 2026",
+    "cta_h2": "Zmierz raz, <em>korzystaj cały sezon.</em>",
+    "cta_lede": "Agrondo rysuje twoje pola na mapie satelitarnej, podaje ich powierzchnię i prowadzi dziennik każdego pola na twoim iPhonie. Bez konta. Do pobrania za darmo.",
+    "download": "Pobierz z App Store",
+    "more_guides": "Więcej poradników",
+    "read_guide": "Przeczytaj poradnik",
+    "crumb_guides": "Poradniki",
+    "crumb_aria": "Ścieżka nawigacji",
+    "langs_label": "Także po",
+    "langs_aria": "Języki",
+    "nav": "Poradniki"
+  },
+  "index": {
+    "title": "Poradniki Agrondo: pomiar powierzchni działki",
+    "desc": "Dwa poradniki: pomiar działki telefonem na mapie satelitarnej oraz mierzenie powierzchni w Google Maps i Google Earth, krok po kroku.",
+    "h1": "Poradniki o pomiarze działki",
+    "lede": "Proste odpowiedzi krok po kroku na najczęściej wyszukiwane pytania o pomiar ziemi. Każdy poradnik zaczyna od tego, co możesz zrobić już teraz za darmo, a potem pokazuje, jak robi to Agrondo na iPhonie."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "pomiar-dzialki-telefonem",
+      "title": "Pomiar działki telefonem: hektary na iPhonie",
+      "desc": "Pomiar działki telefonem: obrysuj pole lub działkę na mapie satelitarnej w iPhonie i odczytaj powierzchnię w hektarach, m² lub akrach.",
+      "h1": "Pomiar działki telefonem",
+      "card": "Obrysuj granicę na mapie satelitarnej i odczytaj powierzchnię w hektarach, metrach kwadratowych lub akrach."
+    },
+    "measure-area-google-maps": {
+      "slug": "mierzenie-powierzchni-google-maps",
+      "title": "Mierzenie powierzchni w Google Maps i Google Earth",
+      "desc": "Mierzenie powierzchni w Google Maps? Mapa Google mierzy tylko odległość. Pomiar działki na mapie zrobisz za darmo w Google Earth albo na iPhonie.",
+      "h1": "Mierzenie powierzchni w Google Maps",
+      "card": "Dlaczego Google Maps podaje tylko odległość i gdzie naprawdę jest darmowe narzędzie do powierzchni."
+    }
+  },
+  "home": {
+    "eyebrow": "Poradniki",
+    "h2": "Pytania o pole, <em>z odpowiedziami.</em>",
+    "lede": "Pomoc krok po kroku przy pomiarze ziemi i prowadzeniu dokumentacji gospodarstwa, zawsze najpierw darmowy sposób.",
+    "all": "Wszystkie poradniki"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

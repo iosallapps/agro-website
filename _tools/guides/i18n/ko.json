@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "업데이트",
+    "date": "2026년 12월 13일",
+    "cta_h2": "한 번 재면, <em>시즌 내내 씁니다.</em>",
+    "cta_lede": "Agrondo는 위성 지도에 농지를 그려 면적을 알려 주고, 농지마다 일지를 iPhone에 남깁니다. 계정이 필요 없고 무료로 다운로드할 수 있습니다.",
+    "download": "App Store에서 다운로드하기",
+    "more_guides": "다른 가이드",
+    "read_guide": "가이드 읽기",
+    "crumb_guides": "가이드",
+    "crumb_aria": "탐색 경로",
+    "langs_label": "다른 언어",
+    "langs_aria": "언어",
+    "nav": "가이드"
+  },
+  "index": {
+    "title": "Agrondo 가이드: 땅 면적 측정",
+    "desc": "면적 측정 앱으로 iPhone에서 땅 면적을 재는 방법과 구글 지도, Google Earth로 면적을 측정하는 방법을 두 가이드에서 단계별로 설명합니다.",
+    "h1": "땅 면적 측정 가이드",
+    "lede": "땅 측정에 관해 가장 많이 찾는 질문에 단계별로 쉽게 답합니다. 각 가이드는 먼저 무료로 할 수 있는 방법을 보여 주고, 이어서 Agrondo가 iPhone에서 어떻게 하는지 설명합니다."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "myeonjeok-cheukjeong-app",
+      "title": "면적 측정 앱: iPhone으로 땅 면적 계산하기",
+      "desc": "면적 측정 앱으로 iPhone 위성 지도에서 밭과 땅의 경계를 따라 그리면 면적이 헥타르, 제곱미터, 에이커로 바로 나옵니다. 걸어 다닐 필요가 없습니다.",
+      "h1": "면적 측정 앱으로 iPhone에서 땅 면적 재기",
+      "card": "위성 지도에서 경계를 따라 그리고 면적을 헥타르, 제곱미터, 에이커로 확인합니다."
+    },
+    "measure-area-google-maps": {
+      "slug": "google-map-myeonjeok",
+      "title": "구글 지도 면적 측정: Google Earth로 재는 법",
+      "desc": "구글 지도 면적 측정은 안 되고 거리만 잴 수 있습니다. Google Earth에서 밭과 땅 면적을 무료로 재는 방법과 iPhone 앱으로 재는 방법을 알려 드립니다.",
+      "h1": "구글 지도 면적 측정 방법",
+      "card": "구글 지도가 거리만 알려 주는 이유와 무료 면적 측정 도구가 실제로 있는 곳."
+    }
+  },
+  "home": {
+    "eyebrow": "가이드",
+    "h2": "농지에 관한 질문, <em>여기 답이 있습니다.</em>",
+    "lede": "땅 측정과 영농 기록을 단계별로 도와 드립니다. 무료 방법부터 알려 드립니다.",
+    "all": "모든 가이드"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

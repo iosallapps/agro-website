@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Güncellendi",
+    "date": "13 Aralık 2026",
+    "cta_h2": "Bir kez ölçün, <em>bütün sezon kullanın.</em>",
+    "cta_lede": "Agrondo tarlalarınızı uydu haritası üzerinde çizer, alanını verir ve her tarlanın günlüğünü iPhone'unuzda tutar. Hesap gerekmez. Ücretsiz indirin.",
+    "download": "App Store'dan İndirin",
+    "more_guides": "Diğer rehberler",
+    "read_guide": "Rehberi okuyun",
+    "crumb_guides": "Rehberler",
+    "crumb_aria": "Konum yolu",
+    "langs_label": "Diğer diller",
+    "langs_aria": "Diller",
+    "nav": "Rehberler"
+  },
+  "index": {
+    "title": "Agrondo Rehberleri: Arazi Alanı Ölçme",
+    "desc": "İki rehber: iPhone'da tarla ölçme uygulamasıyla uydu haritası üzerinde alan ölçme ve Google Haritalar ile Google Earth'te alan ölçme, adım adım.",
+    "h1": "Arazi ölçme rehberleri",
+    "lede": "Arazi ölçme hakkında en çok aranan sorulara sade, adım adım cevaplar. Her rehber önce ücretsiz yapabileceğiniz yolu, ardından Agrondo'nun bunu iPhone'da nasıl yaptığını gösterir."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "tarla-olcme-uygulamasi",
+      "title": "Tarla Ölçme Uygulaması: iPhone ile Arazi Ölçme",
+      "desc": "Tarla ölçme uygulaması ile tarlanızı iPhone'da uydu haritası üzerinde çizin, alanı hektar veya m² olarak görün ve kolayca dönüme çevirin.",
+      "h1": "Tarla ölçme uygulaması ile iPhone'da alan ölçme",
+      "card": "Sınırı uydu haritası üzerinde çizin ve alanı hektar, metrekare veya akre olarak okuyun."
+    },
+    "measure-area-google-maps": {
+      "slug": "google-haritalar-alan-olcme",
+      "title": "Google Haritalar Alan Ölçme ve Google Earth",
+      "desc": "Google Haritalar ile alan ölçme olur mu? Uygulama yalnızca mesafe ölçer. Tarlanın alanını Google Earth'te ücretsiz ölçmeyi ve iPhone yolunu anlatıyoruz.",
+      "h1": "Google Haritalar ile alan ölçme",
+      "card": "Google Haritalar neden yalnızca mesafe verir ve ücretsiz alan aracı aslında nerededir."
+    }
+  },
+  "home": {
+    "eyebrow": "Rehberler",
+    "h2": "Tarla soruları, <em>cevaplarıyla.</em>",
+    "lede": "Arazi ölçme ve çiftlik kayıtları için adım adım yardım, önce ücretsiz yol.",
+    "all": "Tüm rehberler"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

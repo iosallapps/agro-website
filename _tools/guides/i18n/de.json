@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Aktualisiert",
+    "date": "13. Dezember 2026",
+    "cta_h2": "Einmal messen, <em>die ganze Saison nutzen.</em>",
+    "cta_lede": "Agrondo zeichnet deine Felder auf einer Satellitenkarte ein, zeigt dir die Fläche und führt das Journal jedes Feldes auf deinem iPhone. Kein Konto. Kostenloser Download.",
+    "download": "Laden im App Store",
+    "more_guides": "Weitere Ratgeber",
+    "read_guide": "Ratgeber lesen",
+    "crumb_guides": "Ratgeber",
+    "crumb_aria": "Brotkrumennavigation",
+    "langs_label": "Auch auf",
+    "langs_aria": "Sprachen",
+    "nav": "Ratgeber"
+  },
+  "index": {
+    "title": "Agrondo Ratgeber: Flächen messen",
+    "desc": "Zwei Ratgeber: Fläche messen mit dem iPhone auf der Satellitenkarte und Fläche messen in Google Maps und Google Earth, Schritt für Schritt.",
+    "h1": "Ratgeber zum Vermessen von Flächen",
+    "lede": "Einfache Antworten Schritt für Schritt auf die Fragen zum Flächenmessen, die am häufigsten gesucht werden. Jeder Ratgeber zeigt zuerst, was du schon kostenlos machen kannst, und dann, wie Agrondo es auf dem iPhone löst."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "flaeche-messen-iphone",
+      "title": "Fläche messen mit dem iPhone: Feld und Grundstück",
+      "desc": "Fläche messen mit dem iPhone: Zeichne Feld oder Grundstück auf der Satellitenkarte nach und lies die Fläche in Hektar, m² oder Acres ab.",
+      "h1": "Fläche messen mit dem iPhone",
+      "card": "Zeichne die Grenze auf einer Satellitenkarte nach und lies die Fläche in Hektar, Quadratmetern oder Acres ab."
+    },
+    "measure-area-google-maps": {
+      "slug": "flaeche-messen-google-maps",
+      "title": "Fläche messen in Google Maps und Google Earth",
+      "desc": "Google Maps misst nur Entfernungen. So misst du die Fläche eines Feldes kostenlos in Google Earth am Handy und mit einer App auf dem iPhone.",
+      "h1": "Fläche messen in Google Maps",
+      "card": "Warum Google Maps nur eine Entfernung liefert und wo das kostenlose Werkzeug für Flächen wirklich steckt."
+    }
+  },
+  "home": {
+    "eyebrow": "Ratgeber",
+    "h2": "Fragen zum Feld, <em>beantwortet.</em>",
+    "lede": "Hilfe Schritt für Schritt beim Vermessen von Flächen und beim Führen von Hofaufzeichnungen, mit dem kostenlosen Weg zuerst.",
+    "all": "Alle Ratgeber"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

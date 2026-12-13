@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Aggiornato il",
+    "date": "13 dicembre 2026",
+    "cta_h2": "Misuri una volta, <em>ce l'hai tutta la stagione.</em>",
+    "cta_lede": "Agrondo disegna i tuoi campi su una mappa satellitare, ti dà la superficie e tiene il quaderno di ogni campo sul tuo iPhone. Senza account. Download gratuito.",
+    "download": "Scarica su App Store",
+    "more_guides": "Altre guide",
+    "read_guide": "Leggi la guida",
+    "crumb_guides": "Guide",
+    "crumb_aria": "Percorso",
+    "langs_label": "Anche in",
+    "langs_aria": "Lingue",
+    "nav": "Guide"
+  },
+  "index": {
+    "title": "Guide Agrondo: misurare terreni",
+    "desc": "Come misurare un terreno con lo smartphone e come misurare una superficie gratis da Google Maps e Google Earth: due guide semplici, passo passo.",
+    "h1": "Guide per misurare i terreni",
+    "lede": "Risposte semplici, passo passo, alle domande più cercate sulla misura dei terreni. Ogni guida parte da quello che puoi già fare gratis, poi mostra come lo fa Agrondo su iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "app-misurare-terreni",
+      "title": "App per misurare terreni con l'iPhone",
+      "desc": "App per misurare terreni con lo smartphone: traccia il confine su una mappa satellitare e leggi la superficie in ettari o metri quadrati su iPhone.",
+      "h1": "App per misurare terreni: come misurare un campo con l'iPhone",
+      "card": "Traccia il confine su una mappa satellitare e leggi la superficie in ettari, metri quadrati o acri."
+    },
+    "measure-area-google-maps": {
+      "slug": "misurare-superficie-google-maps",
+      "title": "Misurare una superficie da Google Maps e Google Earth",
+      "desc": "Google Maps misura distanze, non superfici. Ecco come misurare un terreno con Google Earth gratis, per il calcolo degli ettari, e come farlo su iPhone.",
+      "h1": "Come misurare una superficie da Google Maps",
+      "card": "Perché Google Maps ti dà solo una distanza e dove si trova davvero lo strumento gratuito per la superficie."
+    }
+  },
+  "home": {
+    "eyebrow": "Guide",
+    "h2": "Domande sui campi, <em>con risposta.</em>",
+    "lede": "Aiuto passo passo per misurare i terreni, partendo dalla soluzione gratuita.",
+    "all": "Tutte le guide"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}

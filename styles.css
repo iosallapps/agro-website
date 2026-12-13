@@ -1685,3 +1685,75 @@ a.langs__item:hover { background: rgba(255, 255, 255, 0.1); }
 /* overscroll:start  the aurora stretches from its bottom edge while iOS rubber-bands the top (--osy set by the script) */
 body::before { transform-origin: 50% 100%; scale: 1 calc(1 + var(--osy, 0) / 1500); }
 /* overscroll:end */
+
+/* guides:start  /guides/ and /<lang>/guides/, built by _tools/build_guides.py. Everything is scoped
+   to .guide (the guide pages) or .guides-teaser (the home section). */
+.legal.guide.wrap--narrow { max-width: 860px; }
+.guide .crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 8px; margin: 0 0 18px; padding: 0; list-style: none; font-size: 0.875rem; color: var(--ink-3); }
+.guide .crumbs li { margin: 0; padding: 0; }
+.guide .crumbs li + li::before { content: "/"; margin-right: 8px; color: var(--ink-4); }
+.guide .crumbs a { color: var(--ink-2); text-decoration: none; }
+.guide .crumbs a:hover { text-decoration: underline; }
+.guide h1 { max-width: 20ch; }
+.guide h2 { margin-top: 48px; }
+.guide .guide-langs { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: -12px 0 24px; font-size: 0.875rem; color: var(--ink-3); }
+.guide .guide-langs ul { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; padding: 0; list-style: none; }
+.guide .guide-langs li { margin: 0; padding: 0; }
+.guide h1 + .guide-langs { margin-top: 14px; }
+.guide .guide-answer { margin: 0 0 24px; padding: 18px 22px; border-radius: 20px; font-size: 1.0625rem; color: var(--ink); max-width: none; background: color-mix(in srgb, var(--c1) 14%, rgba(255, 255, 255, 0.03)); border: 1px solid color-mix(in srgb, var(--c1) 40%, var(--glass-line)); }
+.guide .guide-toc { margin-bottom: 8px; }
+.guide .guide-toc li { break-inside: avoid; }
+.guide section[id] { scroll-margin-top: 96px; }
+.guide ol.guide-steps { counter-reset: step; display: grid; gap: 10px; margin: 18px 0 22px; padding: 0; list-style: none; max-width: none; }
+.guide .guide-steps > li { counter-increment: step; position: relative; margin: 0; padding: 14px 18px 14px 58px; border-radius: 18px; max-width: none; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--glass-line); }
+.guide .guide-steps > li::before { content: counter(step); position: absolute; left: 16px; top: 14px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; font-size: 0.875rem; font-weight: 700; color: var(--on-c1); background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, white), var(--c1)); }
+.guide .guide-steps h3 { margin: 2px 0 4px; font-family: var(--sans); font-size: 1.0625rem; color: var(--ink); }
+.guide .guide-steps p { margin: 0; }
+.guide .guide-note { margin: 18px 0; padding: 16px 20px; border-radius: 18px; background: color-mix(in srgb, var(--warn) 10%, rgba(255, 255, 255, 0.03)); border: 1px solid color-mix(in srgb, var(--warn) 38%, transparent); }
+.guide .guide-note p { max-width: none; }
+.guide .guide-table { margin: 18px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.guide .guide-table table { margin: 0; width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.guide .guide-table th, .guide .guide-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--glass-line); }
+.guide .guide-table--wide table { min-width: 720px; }
+.guide .faq { margin-top: 14px; }
+.guide .faq__a p { margin: 0; }
+.guide .guide-cta { margin: 56px 0 8px; padding: 34px 28px; text-align: center; border-radius: var(--r-card); background: color-mix(in srgb, var(--c1) 12%, rgba(255, 255, 255, 0.04)); border: 1px solid color-mix(in srgb, var(--c1) 35%, var(--glass-line)); }
+.guide .guide-cta__icon { margin: 0 auto 16px; border-radius: 22.5%; }
+.guide .guide-cta h2 { margin: 0 auto 12px; max-width: 18ch; }
+.guide .guide-cta p { max-width: 520px; margin: 0 auto 22px; }
+.guide .guide-lede { font-size: 1.125rem; }
+.guide-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 14px; }
+.guide-card { display: flex; flex-direction: column; gap: 8px; padding: 22px 22px 20px; border-radius: 22px; color: var(--ink); text-decoration: none; background: var(--sheet); border: 1px solid var(--glass-line); transition: transform 200ms var(--ease-out), border-color 200ms; }
+.guide-card:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--c1) 55%, var(--glass-line)); text-decoration: none; }
+.guide-card h2, .guide-card h3 { margin: 0; font-family: var(--sans); font-size: 1.125rem; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; color: var(--ink); max-width: none; }
+.guide-card p { margin: 0; font-size: 0.9375rem; line-height: 1.5; color: var(--ink-2); }
+.guide-card .guide-more { margin-top: auto; padding-top: 6px; font-size: 0.9rem; font-weight: 600; color: var(--green-read); }
+.guide a.guide-card, .guide a.guide-card:hover { color: var(--ink); text-decoration: none; }
+.guide .guide-cards { margin: 18px 0 8px; }
+.guide .guide-related h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); }
+.guides-teaser .guide-cards { margin-top: 32px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.guides-teaser .guides-all { margin-top: 24px; }
+.guides-teaser .guides-all a { font-weight: 600; text-underline-offset: 3px; }
+@media (max-width: 640px) {
+  .guide .guide-toc ol { columns: 1; }
+  .guide .guide-steps > li { padding-left: 52px; }
+  .guide .guide-steps > li::before { left: 12px; }
+  .guide .guide-cta { padding: 28px 18px; }
+}
+/* The Guides link makes the subpage nav six links. Measured with navw.mjs: fr, nl and pt-PT
+   overflowed at 901 px and de, fr, nl, pl, ro wrapped to three rows at 320 px, so the compact
+   bar runs to 960 px and the narrowest phones get tighter links. */
+@media (min-width: 901px) and (max-width: 960px) {
+  .nav__in { gap: 10px; }
+  .nav__brand { font-size: 1.2rem; gap: 8px; }
+  .nav__icon { width: 32px; height: 32px; }
+  .nav__links a { padding-inline: 10px; font-size: 0.8125rem; }
+  .nav__links { padding: 3px; }
+  .langs--top .langs__button { padding: 0 12px; font-size: 0; gap: 0; }
+  .langs--top .langs__globe { font-size: 1.05rem; }
+}
+@media (max-width: 374px) {
+  .nav--pages .nav__links a { padding-inline: 6px; font-size: 0.75rem; }
+  .nav--pages .nav__links { gap: 0; }
+}
+/* guides:end */

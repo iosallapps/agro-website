@@ -1,0 +1,48 @@
+{
+  "ui": {
+    "updated": "Mis à jour le",
+    "date": "13 décembre 2026",
+    "cta_h2": "Mesurez une fois, <em>gardez-le toute la saison.</em>",
+    "cta_lede": "Agrondo dessine vos champs sur une carte satellite, vous donne leur surface et tient le carnet de chaque champ sur votre iPhone. Sans compte. Téléchargement gratuit.",
+    "download": "Télécharger dans l’App Store",
+    "more_guides": "Autres guides",
+    "read_guide": "Lire le guide",
+    "crumb_guides": "Guides",
+    "crumb_aria": "Fil d'Ariane",
+    "langs_label": "Aussi en",
+    "langs_aria": "Langues",
+    "nav": "Guides"
+  },
+  "index": {
+    "title": "Guides Agrondo : mesurer la surface d'un terrain",
+    "desc": "Mesurer la surface d'un terrain avec un iPhone, et calculer une surface gratuitement dans Google Earth : deux guides simples, étape par étape.",
+    "h1": "Guides pour mesurer un terrain",
+    "lede": "Des réponses simples, étape par étape, aux questions les plus courantes sur la mesure d'un terrain. Chaque guide commence par ce que vous pouvez déjà faire gratuitement, puis montre comment Agrondo s'y prend sur iPhone."
+  },
+  "guides": {
+    "measure-land-area-iphone": {
+      "slug": "mesurer-surface-terrain-iphone",
+      "title": "Mesurer la surface d'un terrain avec un iPhone",
+      "desc": "Mesurer la surface d'un terrain ou d'un champ agricole avec un iPhone : tracez sa limite sur une carte satellite et lisez la surface en hectares.",
+      "h1": "Comment mesurer la surface d'un terrain avec un iPhone",
+      "card": "Tracez la limite sur une carte satellite et lisez la surface en hectares, en mètres carrés ou en acres."
+    },
+    "measure-area-google-maps": {
+      "slug": "mesurer-surface-google-maps",
+      "title": "Mesurer une surface sur Google Maps et Google Earth",
+      "desc": "Google Maps mesure des distances, pas des surfaces. Voici comment calculer la surface d'un terrain gratuitement dans Google Earth, et sur iPhone.",
+      "h1": "Comment mesurer une surface sur Google Maps",
+      "card": "Pourquoi Google Maps ne donne qu'une distance, et où se trouve vraiment l'outil gratuit de surface."
+    }
+  },
+  "home": {
+    "eyebrow": "Guides",
+    "h2": "Vos questions sur le terrain, <em>nos réponses.</em>",
+    "lede": "Une aide pas à pas pour mesurer vos terrains, en commençant par la solution gratuite.",
+    "all": "Tous les guides"
+  },
+  "order": [
+    "measure-land-area-iphone",
+    "measure-area-google-maps"
+  ]
+}
