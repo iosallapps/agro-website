@@ -263,10 +263,11 @@
   var page = path.replace(/^\/+/, '');
   if (page === '' || page === 'index.html') page = '';
 
-  /* Only these exist under every locale. Privacy and terms are English-only by
-     decision, so redirecting one sends the visitor to a 404 instead of a policy,
-     and the app links straight to them from the paywall. Bail without storing,
-     so the next visit to a page that IS translated still gets redirected. */
+  /* Only these exist under every locale. Privacy and terms exist in English and
+     Romanian only, so redirecting one would send most visitors to a 404 instead of
+     a policy, and the app links straight to the English ones from the paywall.
+     Bail without storing, so the next visit to a page that IS translated still
+     gets redirected. */
   if (page !== '' && page !== 'support.html' && page !== 'help.html') return;
 
   store(match);
