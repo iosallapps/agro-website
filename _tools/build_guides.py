@@ -29,7 +29,7 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://agrondo.com"
 APP_ID = "6775927132"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261221a"
+CSS_V = "20261222a"
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Visto Apps", "url": "https://vistoapps.com"}
@@ -385,8 +385,6 @@ def render(lang, slug, title, desc, url, alts, graph, crumbs, article, og_type, 
 <meta name="twitter:image" content="{BASE}/img/og-image.jpg">
 <link rel="icon" href="/img/favicon.png" type="image/png" sizes="48x48">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css?v={CSS_V}">
 <script type="application/ld+json">{ld}</script>
 </head>
