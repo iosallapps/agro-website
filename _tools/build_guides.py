@@ -29,7 +29,26 @@ SRC = ROOT / "_tools" / "guides"
 BASE = "https://agrondo.com"
 APP_ID = "6775927132"
 STORE = f"https://apps.apple.com/app/id{APP_ID}"
-CSS_V = "20261229a"
+CSS_V = "20261229b"
+# One campaign per page type, so Apple's privacy threshold does not hide the numbers.
+CT = "web-guide"
+BADGE_W40 = {"en": 119.66, "de": 119.66, "es": 119.66, "fr": 126.51, "it": 119.66, "ja": 108.85, "ko": 129.7, "nl": 119.66, "pl": 119.66, "pt-BR": 119.66, "pt-PT": 119.66, "ro": 119.66, "sv": 119.66, "tr": 151.29, "zh-Hans": 108.85, "zh-Hant": 108.85}
+BADGE_ALT = {"en": "Download on the App Store",
+             "de": "Laden im App Store",
+             "es": "Descárgalo en el App Store",
+             "fr": "Télécharger dans l’App Store",
+             "it": "Scarica su App Store",
+             "ja": "App Storeからダウンロード",
+             "ko": "App Store에서 다운로드하기",
+             "nl": "Download in de App Store",
+             "pl": "Pobierz w App Store",
+             "pt-BR": "Baixar na App Store",
+             "pt-PT": "Descarregar na App Store",
+             "ro": "Descarcă din App Store",
+             "sv": "Hämta i App Store",
+             "tr": "App Store’dan İndirin",
+             "zh-Hans": "在 App Store 下载",
+             "zh-Hant": "在 App Store 下載"}
 LASTMOD = "2026-12-13"
 ORG_ID = "https://vistoapps.com/#org"
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Visto Apps", "url": "https://vistoapps.com"}
@@ -59,42 +78,36 @@ GUIDES = {
         "desc": "Measure a field or a plot on your iPhone in acres, hectares or square meters by tracing its boundary on a satellite map, and get the area as you go.",
         "h1": "How to measure land area on iPhone",
         "card": "Trace the boundary on a satellite map and read the area in acres, hectares or square meters.",
-        "ct": "g-measure-iphone",
     },
     "measure-area-google-maps": {
         "title": "How to Measure Area on Google Maps and Google Earth",
         "desc": "Google Maps measures distance, not area. Here is how to measure the area of a field or a plot for free in Google Earth, and the iPhone way.",
         "h1": "How to measure area on Google Maps",
         "card": "Why Google Maps only gives you a distance, and where the free area tool really is.",
-        "ct": "g-measure-google-maps",
     },
     "how-many-acres-is-my-property": {
         "title": "How Many Acres Is My Property? 3 Ways to Find Out",
         "desc": "Find out how many acres your property or land is: check the deed and the tax record, look it up on a parcel map, or measure it yourself on a map.",
         "h1": "How many acres is my property?",
         "card": "The deed, the county parcel map, or a measurement of your own, and which number to trust.",
-        "ct": "g-acres-property",
     },
     "spray-records": {
         "title": "Spray Records: What to Write Down After Spraying",
         "desc": "What a good spray record holds after every pesticide, herbicide or fertilizer application, a simple template, and how to keep the log on your iPhone.",
         "h1": "Spray records: what to write down after every application",
         "card": "The details worth logging after every application, and a log you will actually keep up.",
-        "ct": "g-spray-records",
     },
     "farm-record-keeping": {
         "title": "Farm Record Keeping: A Simple System for a Season",
         "desc": "A simple farm record keeping system: which records matter, how to log work per field, track costs and harvests, and see the profit of each field.",
         "h1": "Farm record keeping: a simple system that lasts the season",
         "card": "Which records matter, how to log them per field, and how to see what each field made.",
-        "ct": "g-farm-records",
     },
     "crop-rotation-plan": {
         "title": "How to Plan Crop Rotation, With a Simple Example",
         "desc": "Plan a crop rotation for a small farm or a field: the rules that matter, a four year example, and how to keep each field's crop history.",
         "h1": "How to plan a crop rotation",
         "card": "The few rules that matter, a four year example, and a crop history per field.",
-        "ct": "g-crop-rotation",
     },
 }
 EN_UI = {
@@ -185,9 +198,15 @@ def alternates(slug):
     return alts + [("x-default", guide_url(slug, "en"))]
 
 
-def store_link(ct):
-    assert len(ct) <= 40, ct
-    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=127986706&amp;ct={ct}&amp;mt=8"
+def store_link():
+    return f"https://apps.apple.com/app/apple-store/id{APP_ID}?pt=127986706&amp;ct={CT}&amp;mt=8"
+
+
+def store_badge(lang):
+    """Apple's official badge in the page language, 52px tall."""
+    alt = esc(BADGE_ALT[lang])
+    width = round(BADGE_W40[lang] * 52 / 40)
+    return f'<img src="/img/badges/app-store-black-{lang}.svg" width="{width}" height="52" alt="{alt}" loading="lazy">'
 
 
 def check_meta(title, desc, lang):
@@ -255,11 +274,11 @@ def picker_items(lang, slug):
     return "\n".join(items)
 
 
-def site_chrome(lang, slug, ct):
+def site_chrome(lang, slug):
     """Header and footer of the language's support page. The page links are rebuilt (home, help
     and support of this language, privacy and terms where they exist, Guides marked current), the
     language pickers point to this guide in each language or to that language's home, and the
-    App Store chip carries this page's own ct token."""
+    header badge carries the guide campaign token."""
     src = ROOT / ("support.html" if lang == "en" else f"{lang}/support.html")
     page = src.read_text()
     labels = re.findall(r'<a href="[^"]*"(?![^>]*data-guides)[^>]*>([^<]+)</a>',
@@ -280,9 +299,8 @@ def site_chrome(lang, slug, ct):
         block = re.sub(r'(class="(?:nav__brand|foot__brand)" href=")[^"]*"', rf'\g<1>{home_path(lang)}"', block)
         block = re.sub(r'(<ul class="langs__menu">).*?(\n\s*</ul>)',
                        lambda n: n.group(1) + "\n" + picker_items(lang, slug) + n.group(2), block, flags=re.S)
-        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda c: c.group(1) + ct + "-nav", block)
+        block, n = re.subn(r"([?&](?:amp;)?ct=)[^&\"]+", lambda c: c.group(1) + CT, block)
         assert n == (1 if tag == "header" else 0), (lang, tag, n)
-        assert len(ct + "-nav") <= 40, ct
         block = block.replace("&ct=", "&amp;ct=").replace("&mt=", "&amp;mt=")
         parts.append(block)
     return parts
@@ -332,20 +350,20 @@ def lang_switcher(slug, lang):
             f'<ul>{"".join(items)}</ul></nav>')
 
 
-def cta(lang, ct):
+def cta(lang):
     u = ui(lang)
     return f"""
       <section class="guide-cta" aria-labelledby="cta-title">
         <img class="guide-cta__icon" src="/img/app-icon.webp" alt="" width="64" height="64" loading="lazy" decoding="async">
         <h2 id="cta-title">{u["cta_h2"]}</h2>
         <p>{esc(u["cta_lede"])}</p>
-        <a class="btn btn--primary" href="{store_link(ct)}" rel="noopener">{esc(u["download"])}</a>
+        <a class="store-badge" href="{store_link()}" rel="noopener">{store_badge(lang)}</a>
       </section>"""
 
 
-def render(lang, slug, title, desc, url, alts, graph, crumbs, article, og_type, ct):
+def render(lang, slug, title, desc, url, alts, graph, crumbs, article, og_type):
     check_meta(title, desc, lang)
-    header, footer = site_chrome(lang, slug, ct)
+    header, footer = site_chrome(lang, slug)
     alt_links = "\n".join(f'<link rel="alternate" hreflang="{h}" href="{a}">' for h, a in alts)
     others = [LOCALE[l] for l, _ in alts if l not in ("x-default", lang)]
     og_alt = "".join(f'\n<meta property="og:locale:alternate" content="{o}">' for o in others)
@@ -427,7 +445,6 @@ def build_lang(lang):
         url = guide_url(slug, lang)
         body = localize_links((SRC / lang / f"{slug}.html").read_text().strip(), lang)
         others = slugs[i + 1:] + slugs[:i]
-        ct = f'{GUIDES[slug]["ct"]}-{lang.lower()}'
         related = ""
         if others:
             related = f"""
@@ -439,7 +456,7 @@ def build_lang(lang):
   {updated}
   {lang_switcher(slug, lang)}
 {body}
-{cta(lang, ct)}{related}"""
+{cta(lang)}{related}"""
         graph = [{"@type": "Article", "@id": url + "#article", "headline": g["h1"], "description": g["desc"],
                   "inLanguage": lang, "datePublished": LASTMOD, "dateModified": LASTMOD, "mainEntityOfPage": url,
                   "image": BASE + "/img/og-image.jpg", "author": {"@id": ORG_ID}, "publisher": {"@id": ORG_ID},
@@ -455,7 +472,7 @@ def build_lang(lang):
         out = ROOT / guide_path(slug, lang).strip("/") / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(render(lang, slug, g["title"], g["desc"], url, alternates(slug), graph, crumbs, article,
-                              "article", ct))
+                              "article"))
         written.append(out)
 
     gi = GUIDES_INDEX if lang == "en" else I18N[lang]["index"]
@@ -464,7 +481,7 @@ def build_lang(lang):
   {lang_switcher(None, lang)}
   <p class="guide-lede">{esc(gi["lede"])}</p>
       {guide_cards(slugs, "h2", lang)}
-{cta(lang, "guides-" + lang.lower())}"""
+{cta(lang)}"""
     graph = [{"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": gi["title"], "inLanguage": lang,
               "publisher": {"@id": ORG_ID},
               "mainEntity": {"@type": "ItemList", "itemListElement": [
@@ -473,7 +490,7 @@ def build_lang(lang):
     out = ROOT / guide_path(None, lang).strip("/") / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render(lang, None, gi["title"], gi["desc"], url, alternates(None), graph,
-                          [("Agrondo", home), (u["crumb_guides"], url)], article, "website", "guides-" + lang.lower()))
+                          [("Agrondo", home), (u["crumb_guides"], url)], article, "website"))
     written.append(out)
     return written
 
@@ -539,8 +556,6 @@ def patch_llms():
 def main():
     for slug, g in GUIDES.items():
         check_meta(g["title"], g["desc"], "en")
-    cts = [g["ct"] for g in GUIDES.values()]
-    assert len(set(cts)) == len(cts)
     patch_site_pages()
     written = []
     for lang in guide_langs():

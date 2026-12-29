@@ -2,7 +2,7 @@
 """QA for the built guides.   python3 _tools/check_guides.py
 Checks every guide page (and the home page of each guide language) for: em/en dashes in visible
 text, the words Pro/Premium, prices, competitor brand names, JSON-LD that parses, title and
-description lengths, unique ct tokens of at most 40 characters, internal links that resolve,
+description lengths, the page type's ct token (web-guide or web-home), internal links that resolve,
 reciprocal hreflang, and no <header>/<footer> inside the article."""
 import html
 import json
@@ -17,7 +17,6 @@ homes = [ROOT / "index.html"] + sorted(p for p in ROOT.glob("*/index.html") if (
 # apps are named on purpose as the free ways; "field area measure" is Agrondo's own store name.
 BRANDS = re.compile(r"\b(GPS Fields Area Measure|Planimeter|onX|Distance\s*&\s*Area|Farmable|FarmLogs|Granular|Climate FieldView|FieldView|Trimble|John Deere|Agworld|AgriWebb|xarvio|365FarmNet|Agrivi|Cropwise|Map My Field|Measure Map|Bhooja|SIGPAC|Geoportal)\b", re.I)
 errors = []
-cts = {}
 hreflang = {}
 
 
@@ -86,12 +85,10 @@ for p in pages + homes:
         hreflang[canon] = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', doc))
         if hreflang[canon].get(lang) != canon:
             err(p, "hreflang does not list itself")
+    want = "web-guide" if "guides" in p.parts else "web-home"
     for ct in re.findall(r"[?&](?:amp;)?ct=([^&\"]+)", doc):
-        if len(ct) > 40:
-            err(p, f"ct too long: {ct}")
-        if ct in cts and cts[ct] != p:
-            err(p, f"ct {ct} also on {cts[ct].relative_to(ROOT)}")
-        cts[ct] = p
+        if ct != want:
+            err(p, f"ct {ct}, expected {want}")
     for href in re.findall(r'href="(/[^"]*)"', doc):
         if not resolve(href):
             err(p, f"broken link {href}")
@@ -106,6 +103,6 @@ for canon, alts in hreflang.items():
         elif back != alts:
             err(ROOT / "guides", f"{canon}: hreflang set differs on {url}")
 
-print(f"pages: {len(pages)} guide pages + {len(homes)} homes, ct tokens: {len(cts)}")
+print(f"pages: {len(pages)} guide pages + {len(homes)} homes")
 print("\n".join(errors) if errors else "errors: 0")
 sys.exit(1 if errors else 0)

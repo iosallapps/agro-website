@@ -449,20 +449,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .nav__links a.is-active { color: var(--ink); }
 .nav__links a.is-active::after { transform: scaleX(1); }
 
-.nav__chip {
-  margin-left: auto;
-  display: none;
-  align-items: center;
-  padding: 7px 14px;
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-/* The chip appears as soon as there is room for its one line */
-@media (min-width: 520px) {
-  .nav__chip { display: inline-flex; }
-}
+/* Apple's badge in the header: 40px tall, with clear space around it */
+.nav__chip { display: inline-flex; flex: none; margin-left: auto; line-height: 0; border-radius: 6px; }
+.nav__chip img { height: 40px; width: auto; }
 
 /* Two kinds of nav, and they cannot follow the same rule.
 
@@ -481,22 +470,20 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
    after the subpages had grown a fifth, which is how the gap survived. */
 @media (min-width: 760px) {
   .nav__links { display: flex; }
-  .nav__chip { margin-left: 16px; }
 }
 
-/* Subpages below 760px: brand on the first row, routes on the second.
+/* Subpages up to 1140px: brand and App Store badge on the first row, routes on the second.
    The links wrap rather than scroll, so nothing hides off the edge on a
    narrow handset. Compact, because this bar is sticky and every pixel it
    takes is a pixel of reading gone. */
-@media (max-width: 759px) {
+@media (max-width: 1140px) {
   .nav--pages .nav__in {
     flex-wrap: wrap;
-    row-gap: 0;
+    row-gap: 4px;
     min-height: 0;
     padding-block: 4px;
   }
   .nav--pages .nav__brand { min-height: 44px; }
-  .nav--pages .nav__chip { order: 0; }
 
   .nav--pages .nav__links {
     order: 1;
@@ -511,23 +498,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   /* The bar is two rows tall here, so anchors need more clearance */
   .nav--pages ~ main .section,
   .nav--pages ~ main [id] { scroll-margin-top: 112px; }
-}
-
-/* Measured at 768px: .nav__in wanted 780px of a 768px viewport, the chip's
-   right border was cut off by the viewport edge, and the brand was squeezed
-   below its own text so the bar read "AgrondoHome". Five links plus the chip
-   do not fit on one row from 760px, where the links switch on, upward.
-
-   Measured again after the fix, forcing the chip back on at each width: the
-   row stops overflowing at 810px in Chrome on macOS. The ceiling here is 900
-   rather than 810 on purpose. 810 is one font stack's answer, and this site
-   ships no webfont, so a reader on Segoe or Roboto gets wider links and a
-   wider chip than the number above. 90px is the margin bought for that.
-
-   Below 760px the bar wraps to two rows and the chip has the first row to
-   itself, so the band has a floor as well as a ceiling. */
-@media (min-width: 760px) and (max-width: 900px) {
-  .nav__chip { display: none; }
 }
 
 /* Skip link. .visually-hidden clips with rect(), which cannot be undone on
@@ -1471,12 +1441,10 @@ a.langs__item:focus-visible { outline: 2px solid var(--green); outline-offset: -
 }
 
 /* The app is live: the chip became a link to the App Store page. */
-a.nav__chip { text-decoration: none; }
-a.nav__chip:hover { color: var(--ink); }
 
 /* Apple's official badge, used as supplied: never recoloured or redrawn. */
 .store-badge { display: inline-block; line-height: 0; border-radius: 8px; }
-.store-badge img { width: 150px; height: 50px; }
+.store-badge img { width: auto; height: 52px; }
 
 /* ============================================================
    VISTO SKIN
@@ -1568,8 +1536,6 @@ h1 em, h2 em { font-style: normal; color: var(--accent-a); }
 .nav__links a:hover { background: rgba(255, 255, 255, 0.08); }
 .nav__links a::after { display: none; }
 .nav__links a[aria-current="page"], .nav__links a.is-active { background: color-mix(in srgb, var(--c1) 45%, rgba(255, 255, 255, 0.06)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2); color: var(--ink); }
-.nav__chip { font-family: var(--sans); font-weight: 600; letter-spacing: 0.04em; text-transform: none; font-size: 0.8125rem; color: var(--ink); background: rgba(255, 255, 255, 0.08); border-color: var(--glass-line-2); }
-a.nav__chip:hover { background: rgba(255, 255, 255, 0.14); border-color: var(--glass-line-2); }
 @media (max-width: 759px) {
   .nav--pages .nav__links { margin-inline: 0; padding: 4px; gap: 2px; justify-content: center; }
   .nav--pages .nav__links a { min-height: 38px; padding-inline: 11px; font-size: 0.8125rem; }
@@ -1650,7 +1616,6 @@ a.langs__item:hover { background: rgba(255, 255, 255, 0.1); }
   .legal-table td::before { content: attr(data-label); display: block; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; color: var(--ink-3); }
 }
 @media (max-width: 640px) { :root { --gut: 28px; } }
-@media (min-width: 760px) and (max-width: 1140px) { .nav__chip { display: none; } }
 @media (min-width: 760px) and (max-width: 900px) {
   .nav__in { gap: 10px; }
   .nav__brand { font-size: 1.2rem; gap: 8px; }
@@ -1740,18 +1705,14 @@ body::before { transform-origin: 50% 100%; scale: 1 calc(1 + var(--osy, 0) / 150
 }
 /* guides:end */
 
-/* header-get:start  phones: the header chip stays, short and filled, so the App Store is one tap away without scrolling */
-.nav__chip-short { display: none; }
-@media (max-width: 519px) {
-  .nav__chip { display: inline-flex; justify-content: center; min-height: 40px; margin-left: auto; padding: 0 14px; border-color: transparent; font-size: 0.875rem; font-weight: 600; color: var(--on-c1); background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, white), var(--c1)); }
-  .nav__chip:hover { color: var(--on-c1); text-decoration: none; }
-  .nav__chip-long { display: none; }
-  .nav__chip-short { display: inline; }
-}
+/* header-get:start  narrow phones: tighter bar so the badge keeps its size */
 @media (max-width: 374px) {
   .nav__in { gap: 8px; }
   .nav__brand { font-size: 1.1rem; gap: 6px; }
   .nav__icon { width: 28px; height: 28px; }
-  .nav__chip { padding: 0 11px; font-size: 0.8125rem; }
 }
+/* the wordmark leaves the bar before the badge or the language button would wrap */
+@media (max-width: 430px) { .nav__brand span { display: none; } }
+.hero__cta .store-badge { margin-block: 2px; }
+.hero__body > .hero__cta + .hero__spec { margin-top: 24px; }
 /* header-get:end */
