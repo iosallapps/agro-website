@@ -1739,3 +1739,19 @@ body::before { transform-origin: 50% 100%; scale: 1 calc(1 + var(--osy, 0) / 150
   .nav--pages .nav__links { gap: 0; }
 }
 /* guides:end */
+
+/* header-get:start  phones: the header chip stays, short and filled, so the App Store is one tap away without scrolling */
+.nav__chip-short { display: none; }
+@media (max-width: 519px) {
+  .nav__chip { display: inline-flex; justify-content: center; min-height: 40px; margin-left: auto; padding: 0 14px; border-color: transparent; font-size: 0.875rem; font-weight: 600; color: var(--on-c1); background: linear-gradient(180deg, color-mix(in srgb, var(--c1) 55%, white), var(--c1)); }
+  .nav__chip:hover { color: var(--on-c1); text-decoration: none; }
+  .nav__chip-long { display: none; }
+  .nav__chip-short { display: inline; }
+}
+@media (max-width: 374px) {
+  .nav__in { gap: 8px; }
+  .nav__brand { font-size: 1.1rem; gap: 6px; }
+  .nav__icon { width: 28px; height: 28px; }
+  .nav__chip { padding: 0 11px; font-size: 0.8125rem; }
+}
+/* header-get:end */
